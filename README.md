@@ -29,11 +29,13 @@ pytest.ini  运行配置
 3. **接口 + 数据库双端断言**：不仅看响应码，还查询 MySQL 校验落库数据是否一致，覆盖“接口返回成功但数据没写进去”的盲区。
 4. **Allure 附件**：请求体、响应体、断言失败信息挂到报告上，失败用例不需要翻日志就能定位。
 
-## 如何运行
-
+## 快速开始
+​```
 pip install -r requirements.txt
+# 配置 test.ini / .env（DB 连接、测试环境地址）
 pytest --alluredir=./allure-results
 allure serve ./allure-results
+​```
 
 ## 📊 在线报告地址
 [在线 Allure 测试报告](https://QIuyi79.github.io/api_auto_test/)
